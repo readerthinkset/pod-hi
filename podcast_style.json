@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY HINDI",
+ "language": "Hindi",
+ "native_label": "HINDI",
+ "level": "A2",
+ "speaking": "bol rahe hain",
+ "listening": "sun rahe hain",
+ "host1": "ARJUN",
+ "host2": "PRIYA",
+ "site": "velocityhindi.com",
+ "accent": [
+  255,
+  180,
+  90
+ ],
+ "accent2": [
+  235,
+  95,
+  45
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": "translit",
+ "script_font": "NotoSansDevanagari-Bold.ttf",
+ "shape": true,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "hi"
+}
